@@ -1,11 +1,11 @@
 {
-  "version": "0.3.1",
+  "version": "0.4.0",
   "x86_64-linux": {
-    "url": "https://anoma.ly/release/browse/files/b3f6957a7b3a8d3cb2e7c0629f9a34a965c79aa0d31ef4f98fcec7077c2d1925/opencode-browse-linux-x64-0.3.1.tgz",
-    "sha256": "b3f6957a7b3a8d3cb2e7c0629f9a34a965c79aa0d31ef4f98fcec7077c2d1925"
+    "url": "https://anoma.ly/release/browse/files/7f9b4266a85428114c9a405f7c53eab159f2c5930c816fbfdbbf5a8f9d521986/opencode-browse-linux-x64-0.4.0.tgz",
+    "sha256": "7f9b4266a85428114c9a405f7c53eab159f2c5930c816fbfdbbf5a8f9d521986"
   },
   "aarch64-linux": {
-    "url": "https://anoma.ly/release/browse/files/f1dce55957f6a1856a768e261c0b32e133a29902e0281499468b646c1c6b9af5/opencode-browse-linux-arm64-0.3.1.tgz",
-    "sha256": "f1dce55957f6a1856a768e261c0b32e133a29902e0281499468b646c1c6b9af5"
+    "url": "https://anoma.ly/release/browse/files/095652f9325b69011441b0d61b330462ba75ef48ca343742234636fddc386192/opencode-browse-linux-arm64-0.4.0.tgz",
+    "sha256": "095652f9325b69011441b0d61b330462ba75ef48ca343742234636fddc386192"
   }
 }
