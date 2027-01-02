@@ -1,11 +1,11 @@
 {
-  "version": "0.5.4",
+  "version": "0.5.5",
   "x86_64-linux": {
-    "url": "https://anoma.ly/release/browse/files/83fa1ef1bb243836233509f62368b00c37bbcf62e93730d55acaeb6848d5b97d/opencode-browse-linux-x64-0.5.4.tgz",
-    "sha256": "83fa1ef1bb243836233509f62368b00c37bbcf62e93730d55acaeb6848d5b97d"
+    "url": "https://anoma.ly/release/browse/files/398a38457c38f824e7f07e9b01ff56737b57757d1014c1556e79f9dc6fe99adc/opencode-browse-linux-x64-0.5.5.tgz",
+    "sha256": "398a38457c38f824e7f07e9b01ff56737b57757d1014c1556e79f9dc6fe99adc"
   },
   "aarch64-linux": {
-    "url": "https://anoma.ly/release/browse/files/922aa7586b68f96c93d292cc651432f9c3f145a3f7e9c053268705084c274316/opencode-browse-linux-arm64-0.5.4.tgz",
-    "sha256": "922aa7586b68f96c93d292cc651432f9c3f145a3f7e9c053268705084c274316"
+    "url": "https://anoma.ly/release/browse/files/5df6024b006afc5a51d99f35a2c04ce0317e5e71754e9aca197d9b108928716c/opencode-browse-linux-arm64-0.5.5.tgz",
+    "sha256": "5df6024b006afc5a51d99f35a2c04ce0317e5e71754e9aca197d9b108928716c"
   }
 }
